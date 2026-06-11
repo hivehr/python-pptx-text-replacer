@@ -30,7 +30,7 @@ classifiers = [
     "Topic :: Utilities",
 ]
 
-dependencies = [ "python-pptx@git+https://github.com/ethancowardhive/python-pptx" ]
+dependencies = [ "python-pptx@git+https://github.com/hivehr/python-pptx@49afe2c62b5d3defbbb0c7931fda79f481f88246" ]
 
 dynamic = [ "version" ]
 
